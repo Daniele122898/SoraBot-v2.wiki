@@ -1,0 +1,32 @@
+<hr/>
+<h1 align="center">
+	Clans
+</h1>
+<hr/>
+
+### General 
+The Clan Name will be shown on your personalized Profile Card right below your name. So choose your clan name wisely.
+
+<img src="https://cdn.discordapp.com/attachments/281590618260766720/413075554645049344/192750776005689344.png" alt="Profile Card">
+
+This feature is still in development. But it can already be used to fight for the #1 stop on the list!
+
+### Commands
+| Command           | Alias                                                      | Parameter                       | Example                                                                   | Output                                                                                                                                     |
+|-------------------|------------------------------------------------------------|---------------------------------|---------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| `clanaccept`      | `caccept`, `accept`                                        | Clan Name                       | `$accept Ronin`                                                           | Accepts a pending clan invite.                                                                                                             |
+| `clandecline`     | `cdecline`, `decline`                                      | Clan Name                       | `$decline Ronin`                                                          | Declines a pending clan invite.                                                                                                            |
+| `createclan`      | `cclan`                                                    | Clan Name                       | `$cclan Ronin`                                                            | Creates a Clan with the specified name                                                                                                     |
+| `claninfo`        | `cinfo`                                                    | [clanName]                      | `$cinfo Ronin` / `$cinfo`                                                 | Shows Infos about the specified clan. If the name is omitted it will show the clan you are part of.                                        |
+| `rmclanavatar`    | `rmcavatar`, `rmcava`                                      | *none*                          | `$rmcava`                                                                 | Removes the current Clan avatar if set.                                                                                                    |
+| `clanavatar`      | `cavatar`, `cava`                                          | Url to an Image or attach Image | `$cava https://i.imgur.com/PvYs6dc.png` / `$cava [WITH IMAGE ATTACHMENT]` | The URL must end in a Image extension like .jpg, .png, .gif, .jpeg. Otherwise upload an image and add the command as message to the image. |
+| `clanleave`       | `cleave`, `leaveclan`                                      | *none*                          | `$cleave`                                                                 | Leaves your clan.                                                                                                                          |
+| `claninvite`      | `cinvite`                                                  | @mention or name#discrim        | `$cinvite @Serenity#0783` / `$cinvite Serenity#0783`                      | Invites the specified user to your clan.                                                                                                   |
+| `rmclaninvite`    | `rmcinvite`, `rminvite`, `revoke`                          | @mention or name#discrim        | `$rminvite @Serenity#0783` / `$rminvite Serenity#0783`                    | Removes a pending invitation to a User.                                                                                                    |
+| `clanstaff`       | `cstaff`                                                   | @mention or name#discrim        | `$cstaff @Serenity#0783` / `$cstaff Serenity#0783`                        | Makes the specified user Staff in your clan.                                                                                               |
+| `removeclanstaff` | `rmcstaff`                                                 | @mention or name#discrim        | `$rmcstaff @Serenity#0783` / `$rmcstaff Serenity#0783`                    | Removes specified user from Staff team                                                                                                     |
+| `clanremove`      | `cremove`, `removeclan`, `rmc`, `rmclan`                   | *none*                          | `$rmc`                                                                    | Removes your clan. This can only be performed by the clan owner. All members will be kicked.                                               |
+| `clanowner`       | `cowner`                                                   | @mention or name#discrim        | `$cowner @Serenity#0783` / `$cowner Serenity#0783`                        | Makes specified user the clan owner.                                                                                                       |
+| `clankick`        | `ckick`                                                    | @mention or name#discrim        | `$ckick @Serenity#0783` / `$ckick Serenity#0783`                          | Kicks the specified user from the clan                                                                                                     |
+| `clandescription` | `cdescription`, `cdesc`, `clandesc`                        | Clan Description                | `$cdesc This is the official Ronin Clan.`                                 | Changes the description of the clan shown in the info page                                                                                 |
+| `clanlist`        | `clantop`, `clantop10`, `top10clans`, `bestclans`, `clist` | *none*                          | `$clist`                                                                  | Shows the top 10 Clans by total EXP of all members                                                                                         |
