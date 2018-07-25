@@ -36,6 +36,7 @@ All parameters given in `[]` are **OPTIONAL**!
  - [Share Music and playlists](https://github.com/Daniele122898/SoraBot-v2/wiki/share-music)
  - [Sora-Admin and Sora-DJ](https://github.com/Daniele122898/SoraBot-v2/wiki/sora-admin-and-sora-dj)
  - [Clans](https://github.com/Daniele122898/SoraBot-v2/wiki/clans)
+ - [Economy](https://github.com/Daniele122898/SoraBot-v2/wiki/Economy)
  - [Moderation, Ban, Kicks and Logging](https://github.com/Daniele122898/SoraBot-v2/wiki/moderation)
  - [Custom Join / Leave Announcements](https://github.com/Daniele122898/SoraBot-v2/wiki/announcements)
  - [Pats, Hugs, Kisses etc](https://github.com/Daniele122898/SoraBot-v2/wiki/interactions)
