@@ -8,7 +8,7 @@
 The EXP you gain is global on all guilds Sora is on. There is a leaderboard for global and local. Local means it shows the highest levels of all users in YOUR guild. Global shows ALL users.  
 **NOTE:** Once you reach level 10 you can set your own CUSTOM BG for Sora. Instead of having presets, you can use ANY link to an image on the internet or attach it directly to your message! Sora will try to crop it and make it fit ;)
 #### Example 
-<img src="https://cdn.discordapp.com/attachments/281590618260766720/413075554645049344/192750776005689344.png" alt="Profile Card">
+<img src="https://i.imgur.com/0rB7bFi.png" alt="Profile Card">
 
 ### Commands
 
