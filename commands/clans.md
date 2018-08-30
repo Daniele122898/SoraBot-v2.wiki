@@ -9,7 +9,6 @@ The Clan Name will be shown on your personalized Profile Card right below your n
 
 <img src="https://cdn.discordapp.com/attachments/281590618260766720/413075554645049344/192750776005689344.png" alt="Profile Card">
 
-This feature is still in development. But it can already be used to fight for the #1 stop on the list!
 
 ### Commands
 | Command           | Alias                                                      | Parameter                       | Example                                                                   | Output                                                                                                                                     |
