@@ -7,7 +7,7 @@
 ### General 
 The Clan Name will be shown on your personalized Profile Card right below your name. So choose your clan name wisely.
 
-<img src="https://cdn.discordapp.com/attachments/281590618260766720/413075554645049344/192750776005689344.png" alt="Profile Card">
+<img src="https://i.imgur.com/0rB7bFi.png" alt="Profile Card">
 
 
 ### Commands
