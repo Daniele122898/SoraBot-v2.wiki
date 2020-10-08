@@ -1,5 +1,10 @@
 <hr/>
 <h1 align="center">
+	DEPRECATED
+</h1>
+<h3>Please use the help command. This wiki is outdated and will no longer be maintained!</h3>
+<hr/>
+<h1 align="center">
 	Sora Help Center
 </h1>
 <p align="center">
